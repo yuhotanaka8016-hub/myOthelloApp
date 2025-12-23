@@ -1,0 +1,42 @@
+@charset 'utf-8';
+
+#board {
+	width: 400px;
+	height: 400px;
+	background-color: #006600;
+	/* オセロの緑色 */
+	display: grid;
+	grid-template-columns: repeat(8, 1fr);
+	/* 8列 */
+	grid-template-rows: repeat(8, 1fr);
+	/* 8行 */
+	border: 2px solid #333;
+}
+
+.cell {
+	border: 1px solid #333;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+}
+
+/* 石のスタイル */
+.stone {
+	width: 80%;
+	height: 80%;
+	border-radius: 50%;
+}
+
+.black {
+	background-color: black;
+}
+
+.white {
+	background-color: white;
+}
+
+.black-turn {
+	color: #333;
+
+}
